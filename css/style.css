@@ -2,11 +2,14 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+     background-image: url('images/supermar.jpg');
     }
     body {
     font-family: Arial, sans-serif;
     background-color: #d7c7fd;
     padding: 20px;
+   
+   
     }
     .container {
     max-width: 1200px;
